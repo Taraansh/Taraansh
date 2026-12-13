@@ -57,5 +57,6 @@ SQLi · XSS · CSRF · IDOR · broken access control · authentication bypass ·
 
 ## 📫 Connect
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-080d19?style=flat&logo=vercel&logoColor=white)](https://taraansh-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/taraansh/)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-Top%202%25-212C42?style=flat&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/rogueVicious9)
